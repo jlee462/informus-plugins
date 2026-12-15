@@ -12,6 +12,8 @@ workspace, **Connect**. You can revoke it any time from **Your passes** in Flow.
 - `/informus-flow:capture-a-thought`: your words onto the right priority, after your yes
 - `/informus-flow:work-a-package`: open a package and move it forward
 - `/informus-flow:build-from-a-package`: build a package in the repository you're in
+- `/informus-flow:define-done`: agree on a definition of done before any work starts. Turn it on in
+  Flow (account menu → **Agree on done first**) and Claude interviews you first on every task
 
 The plugin carries no keys and no data. It only works for people with access to an Informus Flow
 workspace.

@@ -14,6 +14,9 @@ workspace, **Connect**. You can revoke it any time from **Your passes** in Flow.
 - `/informus-flow:build-from-a-package`: build a package in the repository you're in
 - `/informus-flow:define-done`: agree on a definition of done before any work starts. Turn it on in
   Flow (account menu → **Agree on done first**) and Claude interviews you first on every task
+- `/informus-flow:eddie`: Eddie, morning and night. Where you left off, continuing or something new,
+  a done agreed before work that matters, and each line checked at night with tomorrow's first step.
+  A workspace can have Eddie check the goal first for everyone in it
 
 The plugin carries no keys and no data. It only works for people with access to an Informus Flow
 workspace.
